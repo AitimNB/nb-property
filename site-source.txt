@@ -1,0 +1,12 @@
+# NB Property website source — ไฟล์เว็บเก็บใน Google Drive (โฟลเดอร์ "NB เว็บไซต์ — ไฟล์ขึ้นเว็บ GitHub (ห้ามลบ)")
+# ห้ามแก้เองถ้าไม่แน่ใจ: Claude อัปเดตไฟล์นี้ทุกครั้งที่อัปเดตเว็บ แล้ว GitHub จะขึ้นเว็บใหม่เอง
+version 2026-11-28
+sha256 5137c529048246a07ad5e98545ea0cbeb5c0c4ab035e1148a12641ff0e55788d
+part 1XdRJzB2IRhXDjO3A48iJIhD8WmgV60J_
+part 1s_bF1mVaYZ2O5pjLk57LHe-dTiGJ6KQP
+part 1-pGqmtV2AMqhUoo4-YCRE8cQuGOuA04Z
+part 1UJrS-qTJYz5xxxN5fyOdYfIcHHg5H5YF
+part 1N8xIAscnBMkd22Ls0UIFPDp9-FksG1b5
+part 18CQAY0LLCGUCCjWHXz2TZ3GLgvabQKKl
+part 1-SwrL7kmtjLWeoPiRb7eZi7qsMkcPjtu
+part 1SJFekaYQB6PhWnpso7JbRnYWhQoz7QKT
