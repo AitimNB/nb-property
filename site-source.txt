@@ -1,15 +1,15 @@
 # NB Property website source — ไฟล์เว็บเก็บใน Google Drive (โฟลเดอร์ "NB เว็บไซต์ — ไฟล์ขึ้นเว็บ GitHub (ห้ามลบ)")
 # ห้ามแก้เองถ้าไม่แน่ใจ: Claude อัปเดตไฟล์นี้ทุกครั้งที่อัปเดตเว็บ แล้ว GitHub จะขึ้นเว็บใหม่เอง
-version 2026-11-29
-sha256 27b445418dcdffb8a28c80cf6b84e926fe9f252c7f6966e463c8df110aa9bf65
-part 1-48pDdMyblxyAWhpu_Db8GGBuzBGoB6k
-part 1Hn5qXVcoyVRtKTGlJ5SpE20mqBT6BBxe
-part 1o6FVOEFwCD6MdoLF4sZTwnIS-qdDxc0P
-part 1pDWpZZSZ3eiEDINTgFD6mcr2kWxwF-H6
-part 1jdo8OMzuypm4bUCXWfw9wqgyYX6y6fnT
-part 1ia2z8XN0EVH_FeKny3RDGdk83saLFghl
-part 1hyAshZL68Ijakm_7YTGCj30PVXSstCJJ
-part 1tcIeLOimlHvs62XeAQTGusDIys_cHD1w
-part 1ta2g19E2DEzuYGk2LvKzbqGldpplk-Ie
-part 1ZIUg4IiVgHkhL-7prtfaiKAewWdPiaye
-part 1H0XvEPNbFwCNYoO8qh_yeWGU7jtKB5-u
+version 2026-11-29b
+sha256 8f09e6d3a609ec31359d1d0d637b01f2a6b6f67d2a55b2a81d6c9ef6a33943fa
+part 15VT2CF7tm3Y1HE_G_u_e2n7Jr1srlThi
+part 1dOPvipEXODKcjbwk0AjbfI1SLzlvbYxL
+part 1hQxjyo8ezQi78ANhUCCpFPMd1ZZ2bmXT
+part 1Yx1lhMAXaQhqq68GcbRDhFEQb0yaZdh8
+part 1StlZ1zxwmp_qCJnQ_RK5L5qq-jXpgj-n
+part 1H4ZlnyKbxD2Gji425ABUaQEhybVxBhbg
+part 1pVNusS9s9bHkclsAAo_R8dKwSOM70Far
+part 1-vA2BbtgipASYlD-TRoTM7kYCKe7dvXQ
+part 1eGt1PvdfRxc8wKcL53gUq4LPIeDfTVJ9
+part 1KaQd7NIjedbm1lRrNOV03Y4YxZfIb6MN
+part 1vj1nMhlq1Agv9xdipxKQ3gCAkGf2pY39
